@@ -4,9 +4,7 @@ A 3D Pokémon-style adventure where every attack is powered by a university-leve
 
 ## Play
 
-- **In your browser:** https://austinpreston.github.io/ash-does-discrete-math/  
 - **Mac app:** download the `.dmg` from the [latest release](../../releases/latest). Works on Apple Silicon and Intel (macOS 11+). The app is unsigned, so on first launch right-click it and choose Open.
-- **Offline HTML:** download this repo as a ZIP, open the `dist` folder and double-click `index.html`.
 
 Controls: WASD/arrows move, Shift runs, Q/E or mouse drag turns the camera, wheel zooms, F/Enter interacts, Esc menu.
 
