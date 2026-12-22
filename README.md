@@ -1,6 +1,6 @@
 # Pokémon: Ash's Discrete Math Journey
 
-A 3D Pokémon-style adventure where every attack is powered by a university-level discrete math question (counting, pigeonhole and Ramsey, recursion, probability, random variables, the probabilistic method). 300 questions, 6 gyms, 18 stars.
+A 3D Pokémon-style adventure where every attack is powered by a university-level discrete math question (counting, pigeonhole and Ramsey, recursion, probability, random variables, the probabilistic method). 117 questions, 6 gyms, 18 stars.
 
 ## Play
 
